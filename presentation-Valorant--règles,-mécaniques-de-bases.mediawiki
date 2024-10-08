@@ -53,7 +53,7 @@ interface phase d'achats des armes :
 
 
 
-dêgats mis et reçu par les adversaires:
+dêgats mis et reçu par les adversaires:( a droite )
 
 
 <img src="https://i.ytimg.com/vi/xCgtSQug1F4/maxresdefault.jpg"/>
