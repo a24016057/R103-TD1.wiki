@@ -4,9 +4,13 @@ Valorant permet de choisir entre 25 personnages jouables, appelés agents. Chaqu
 Les agents sont séparés en 4 catégories dans le jeu :
 
 Les duellistes : Leur rôle est de créer de l'espace pour leur équipe, afin de pénétrer les zones défendues par les adversaires.
+Les duellistes sont Phoenix, Reyna, Jett, Raze, Yoru, Neon, Iso.
 
-Les initiateurs : Ils ont pour but de prendre des informations sur les comportements ennemis et de faciliter la tâche des duellistes.
+Les initiateurs : Ils ont pour but de prendre des informations sur les comportements ennemis et de faciliter la tâche des duellistes. 
+Les initiateurs sont Sova, Breach, Skye, Kay/O, Fade, Gekko.
 
 Les contrôleurs : Ils mettent en difficulté les défenseurs en obstruant leur champ de vision et en facilitant le controle de la carte.
+Les controleurs sont Brimstone, Viper, Omen, Astra, Harbor, Clove.
 
-Les sentinelles : 
+Les sentinelles : Ces agents excellent dans la défense d'une zone spécifique.
+Les sentinelles sont Sage, Cypher, Killjoy, Chamber, Deadlock, Vyse.
