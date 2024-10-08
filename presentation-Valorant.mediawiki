@@ -1,16 +1,36 @@
-Valorant est un jeu vidéo free-to-play interdit au moins de 16 ans de tir à la première personne (FPS) en multijoueur développé et édité par Riot Games et sorti le 2 juin 2020. On peut y jouer sur divers plateforme (nouveauté ps5, principalement pc, Xbox Series). Le jeu a d'abord été annoncé pour être publié sur Windows durant l'été 2020, sans aucun portage sur console et macOS confirmé, et sa phase de bêta fermée a débuté le 7 avril 2023. Il s'agit du premier jeu développé par Riot Games dans le genre, et il est finalement sorti en version finale le 2 juin 2023
+présentation Valorant:
+
+Valorant est un jeu vidéo gratuit  interdit au moins de 16 ans de tir à la première personne (FPS) en multijoueur développé et édité par Riot Games et sorti le 2 juin 2020. On peut y jouer sur divers plateforme (ps5, principalement pc, Xbox Series). Le jeu a d'abord été annoncé pour être publié sur Windows durant l'été 2020, sans aucun portage sur console et macOS confirmé, et sa phase de bêta fermée a débuté le 7 avril 2023. Il s'agit du premier jeu développé par Riot Games dans le genre, et il est finalement sorti en version finale le 2 juin 2023
 
 Le but du jeu:
 
-Pour gagner une partie il faut remporter 13 manches si il y' a 12 a 12 l'equipe doit voter pour soit une prolongation ou finir en match nul, avant chaque manche les 2 equipes doivent choisir une arme, le premier round étant le " pistol round " ou chaque équipe à obligatoirement 1 pistolet ensuite en fonction de la partie( si tu as fais une bonne manche avec beacoup de kill, desamocer le spike...)  tu reçoit des crédit le maximum de crédit que tu peux recevoir est inscrit dans l'interface d'achats des armes. Ensuite il ya une spécification quand tu vise la tête tu met + de dégât qu'autre part (en fonction des armes les dégâts peuvent êtres beaucoup plus haut: operator)
+Pour gagner une partie il faut remporter 13 manches si il y' a 12 a 12 l'équipe doit voter pour soit une prolongation ou finir en match nul, avant chaque manche les 2 équipes doivent choisir une arme, le premier round étant le " pistol round " ou chaque équipe à obligatoirement 1 pistolet ensuite en fonction de la partie( si tu as fais une bonne manche avec beaucoup de kill, désamorcer le spike...)  tu reçoit des crédits le maximum de crédit que tu peux recevoir est inscrit dans l'interface d'achats des armes, du shield qui est la santé supplémentaire et les compétences du joueur . Ensuite il ya une spécification quand tu vise la tête tu met + de dégât qu'autre part (en fonction des armes les dégâts peuvent êtres beaucoup plus haut: Operator)
 
 
-Concrètement...
+Le Jeu Concrètement ...
 
 
-dans le camps des défenseurs le but est de désamorcer le spike avant qu'il explose. Alors que les attaquants doivent poser et protéger le spike jsuqu'à qu'il explose. Sinon dans les 2 camps tant que le spike n'est pas posé ils peuvent chacun tenter de tuer l'équipe adverse
+dans le camps des défenseurs le but est de désamorcer le spike avant qu'il explose. Alors que les attaquants doivent poser et protéger le spike jusqu'à qu'il explose. Sinon dans les 2 camps tant que le spike n'est pas posé ils peuvent chacun tenter de tuer l'équipe adverse
 
-Source: https://fr.wikipedia.org/wiki/Valorant
+Source: https://fr.wikipedia.org/wiki/Valorant et Moi
+
+Les mécaniques à avoir:
+
+1 Visée et Tir : Pratiquez votre visée dans le champ d'entraînement( mode ou l'on peut tester plusieurs agents et améliorer son "shoot"). Concentrez vous sur le placement de votre réticule(hauteur de tête) et le contrôle du recul des armes(comme la Odin....)
+
+2 Mouvement : Apprenez à bouger efficacement tout en tirant. Le strafe (aller à gauche et à droite) peut rendre difficile pour les ennemis de vous toucher.
+
+3 Utilisation des compétences : Ne jouez pas + de 2 agents!!!, et apprenez avec les compétences de votre agent. Comprendre quand et comment les utiliser peut changer le cours d'une partie.
+
+4 Connaissance des map : Apprenez les différentes map, y compris les points de repère et les emplacements stratégiques. Cela vous aidera à mieux anticiper les mouvements des ennemis.
+
+5 Communication : Utilisez le chat vocal ou textuel pour communiquer avec votre équipe. Annoncez les positions ennemies et élaborer des stratégies .
+
+6 Vision du jeu : Développez votre sens du jeu en observant le comportement des ennemis et en anticipant leurs mouvements.
+
+7 Gestion de l'économie : Apprenez à gérer vos crédits pour acheter les bonnes armes et compétences au bon moment.
+
+En pratiquant ces aspects, vous allez améliorerez vos mécaniques et serez beaucoup plus fort et efficace dans vos parties .
 
 
 
