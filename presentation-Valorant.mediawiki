@@ -1,8 +1,8 @@
 Valorant est un jeu vidéo free-to-play interdit au moins de 16 ans de tir à la première personne (FPS) en multijoueur développé et édité par Riot Games et sorti le 2 juin 2020. On peut y jouer sur divers plateforme (nouveauté ps5, principalement pc, Xbox Series). Le jeu a d'abord été annoncé pour être publié sur Windows durant l'été 2020, sans aucun portage sur console et macOS confirmé, et sa phase de bêta fermée a débuté le 7 avril 2023. Il s'agit du premier jeu développé par Riot Games dans le genre, et il est finalement sorti en version finale le 2 juin 2023
 
 Le but du jeu:
-Pour gagner une partie il faut remporter 13 manches si il y' a 12 a 12 l'equipe doit voter pour soit une prolongation ou finir en match nul, avant chaque manche les 2 equipes doivent choisir une arme, le premier round étant le " pistol round " ou chaque équipe à obligatoirement 1 pistolet ensuite en fonction de la partie( si tu as fais une bonne manche)  tu reçoit des crédit le maximum de crédit que tu peux recevoir est inscrit dans l'interface d'achats des armes 
-
+Pour gagner une partie il faut remporter 13 manches si il y' a 12 a 12 l'equipe doit voter pour soit une prolongation ou finir en match nul, avant chaque manche les 2 equipes doivent choisir une arme, le premier round étant le " pistol round " ou chaque équipe à obligatoirement 1 pistolet ensuite en fonction de la partie( si tu as fais une bonne manche avec beacoup de kill, desamocer le spike...)  tu reçoit des crédit le maximum de crédit que tu peux recevoir est inscrit dans l'interface d'achats des armes 
+Concrètement...
 dans le camps des défenseurs le but est de désamorcer le spike avant qu'il explose. Alors que les attaquants doivent poser et protéger le spike jsuqu'à qu'il explose. Sinon dans les 2 camps tant que le spike n'est pas posé ils peuvent chacun tenter de tuer l'équipe adverse
 
 Source: https://fr.wikipedia.org/wiki/Valorant
