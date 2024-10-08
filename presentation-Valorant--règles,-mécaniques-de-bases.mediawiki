@@ -20,6 +20,7 @@ Le Jeu Concrètement ...
 dans le camps des défenseurs le but est de désamorcer le spike avant qu'il explose. Alors que les attaquants doivent poser et protéger le spike jusqu'à qu'il explose. Sinon dans les 2 camps tant que le spike n'est pas posé ils peuvent chacun tenter de tuer l'équipe adverse
 
 
+
 Les mécaniques à avoir:
 
 1 Visée et Tir : Pratiquez votre visée dans le champ d'entraînement( mode ou l'on peut tester plusieurs agents et améliorer son "shoot"). Concentrez vous sur le placement de votre réticule(hauteur de tête) et le contrôle du recul des armes(comme la Odin....)
@@ -38,6 +39,17 @@ Les mécaniques à avoir:
 
 En pratiquant ces aspects, vous allez améliorerez vos mécaniques et serez beaucoup plus fort et efficace dans vos parties .
 
+
+spike:
+
+
+<img src="https://www.mandatory.gg/wp-content/uploads/valorant-guide-spike-01.jpg"/>
+
+
+interface phase d'achats des armes :
+
+
+<img src="https://cdn-uploads.gameblog.fr/img/review/595379_66b61101b47b3.jpg"/>
 
 Source: https://fr.wikipedia.org/wiki/Valorant et Moi
 
