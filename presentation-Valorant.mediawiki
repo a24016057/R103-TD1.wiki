@@ -3,6 +3,8 @@ Valorant est un jeu vidéo free-to-play interdit au moins de 16 ans de tir à la
 Le but du jeu:
 
 Pour gagner une partie il faut remporter 13 manches si il y' a 12 a 12 l'equipe doit voter pour soit une prolongation ou finir en match nul, avant chaque manche les 2 equipes doivent choisir une arme, le premier round étant le " pistol round " ou chaque équipe à obligatoirement 1 pistolet ensuite en fonction de la partie( si tu as fais une bonne manche avec beacoup de kill, desamocer le spike...)  tu reçoit des crédit le maximum de crédit que tu peux recevoir est inscrit dans l'interface d'achats des armes. Ensuite il ya une spécification quand tu vise la tête tu met + de dégât qu'autre part (en fonction des armes les dégâts peuvent êtres beaucoup plus haut: operator)
+
+
 Concrètement...
 
 
