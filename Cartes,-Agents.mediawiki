@@ -14,3 +14,6 @@ Les controleurs sont Brimstone, Viper, Omen, Astra, Harbor, Clove.
 
 Les sentinelles : Ces agents excellent dans la défense d'une zone spécifique.
 Les sentinelles sont Sage, Cypher, Killjoy, Chamber, Deadlock, Vyse.
+
+ensembes des agents:
+
