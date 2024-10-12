@@ -1,14 +1,3 @@
-présentation Valorant:
-
-Valorant est un jeu vidéo gratuit  interdit au moins de 16 ans de tir à la première personne (FPS) en multijoueur développé et édité par Riot Games et sorti le 2 juin 2020. On peut y jouer sur divers plateforme (ps5, principalement pc, Xbox Series). Le jeu a d'abord été annoncé pour être publié sur Windows durant l'été 2020, sans aucun portage sur console et macOS confirmé, et sa phase de bêta fermée a débuté le 7 avril 2023. Il s'agit du premier jeu développé par Riot Games dans le genre, et il est finalement sorti en version finale le 2 juin 2023. Valorant se distingue par son mélange de stratégie, de compétences individuelles et de travail d'équipe, offrant ainsi une expérience de jeu dynamique et captivante. Que vous soyez un joueur compétitif ou que vous cherchiez simplement à vous amuser, Valorant propose quelque chose pour tout le monde. De plus il a des graphismes coloré et une "ambiance différente" pour chaque type de map 
-
-
-
-
-
-Comment jouer ? règles? mécaniques de bases?
-
-
 Le but du jeu (mode classé):
 
 Pour gagner une partie il faut remporter 13 manches si il y' a 12 a 12 l'équipe doit voter pour soit une prolongation ou finir en match nul, avant chaque manche les 2 équipes doivent choisir une arme, le premier round étant le " pistol round " ou chaque équipe à obligatoirement 1 pistolet ensuite en fonction de la partie( si tu as fais une bonne manche avec beaucoup de kill, désamorcer le spike...)  tu reçoit des crédits le maximum de crédit que tu peux recevoir est inscrit dans l'interface d'achats des armes, du shield qui est la santé supplémentaire et les compétences du joueur. Tu peux aussi voir le nombre de dégâts que tu as mis et reçu par les adversaires et l'endroit ou tu les a touchés "combat report" . Ensuite il ya une spécification quand tu vise la tête tu met + de dégât qu'autre part (en fonction des armes les dégâts peuvent êtres beaucoup plus haut: Operator)
