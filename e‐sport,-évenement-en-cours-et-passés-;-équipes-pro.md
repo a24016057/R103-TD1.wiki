@@ -2,7 +2,7 @@ Il y a plusieurs événements eSport liés à Valorant qui se passe régulièrem
 
 Valorant Champions Tour (VCT) : Le circuit compétitif officiel de Valorant, qui comprend plusieurs étapes comme les Challengers et les Masters, culminant avec le Champions, le championnat du monde.
 
-VAINQUEUR VTC 2024:
+VAINQUEUR VTC 2024(EDWARD GAMING):
 
 <img src="https://files.bo3.gg/uploads/news/28649/title_image/960x480-1eb7f17a5305cbdb7e28f4681f32f7f0.webp" /> 
 
