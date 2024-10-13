@@ -3,7 +3,7 @@ Le but du jeu (mode classé):
 Pour gagner une partie il faut remporter 13 manches si il y' a 12 a 12 l'équipe doit voter pour soit une prolongation ou finir en match nul, avant chaque manche les 2 équipes doivent choisir une arme, le premier round étant le " pistol round " ou chaque équipe à obligatoirement 1 pistolet ensuite en fonction de la partie( si tu as fais une bonne manche avec beaucoup de kill, désamorcer le spike...)  tu reçoit des crédits le maximum de crédit que tu peux recevoir est inscrit dans l'interface d'achats des armes, du shield qui est la santé supplémentaire et les compétences du joueur. Tu peux aussi voir le nombre de dégâts que tu as mis et reçu par les adversaires et l'endroit ou tu les a touchés "combat report" . Ensuite il ya une spécification quand tu vise la tête tu met + de dégât qu'autre part (en fonction des armes les dégâts peuvent êtres beaucoup plus haut: Operator)
 
 
-Le Jeu Concrètement ...
+Le Jeu Concrètement :
 
 
 dans le camps des défenseurs le but est de désamorcer le spike avant qu'il explose. Alors que les attaquants doivent poser et protéger le spike jusqu'à qu'il explose. Sinon dans les 2 camps tant que le spike n'est pas posé ils peuvent chacun tenter de tuer l'équipe adverse
