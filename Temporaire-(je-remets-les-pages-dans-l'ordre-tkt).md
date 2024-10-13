@@ -1,3 +1,9 @@
-Valorant est un jeu vidéo gratuit  interdit au moins de 16 ans de tir à la première personne (FPS) en multijoueur développé et édité par Riot Games et sorti le 2 juin 2020. On peut y jouer sur divers plateforme (ps5, principalement pc, Xbox Series). Le jeu a d'abord été annoncé pour être publié sur Windows durant l'été 2020, sans aucun portage sur console et macOS confirmé, et sa phase de bêta fermée a débuté le 7 avril 2023. Il s'agit du premier jeu développé par Riot Games dans le genre, et il est finalement sorti en version finale le 2 juin 2023. Valorant se distingue par son mélange de stratégie, de compétences individuelles et de travail d'équipe, offrant ainsi une expérience de jeu dynamique et captivante. Que vous soyez un joueur compétitif ou que vous cherchiez simplement à vous amuser, Valorant propose quelque chose pour tout le monde. De plus il a des graphismes coloré et une "ambiance différente" pour chaque type de map. 
+https://fr.wikipedia.org/wiki/Valorant
 
-<img src="https://freight.cargo.site/w/1200/i/3ba796a3f3808c6e995cbdef73b74a3872d530f22b9b3b6b292a159ea0b47511/VALORANT_Logo_V.png" />
+https://playvalorant.com/fr-fr/agents/
+
+https://valorant.fandom.com/wiki/Maps#List_of_Maps
+
+https://www.mandatory.gg/en/valorant/guides-valorant/debuter/les-differentes-classes-dans-valorant/
+
+https://www.riotgames.com/fr/Qui-nous-sommes
